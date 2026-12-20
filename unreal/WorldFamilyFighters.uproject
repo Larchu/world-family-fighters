@@ -1,0 +1,14 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "Games",
+	"Description": "World Family Fighters - Chema #0002 vs Larry #0001, Neon-Bar-Arena World Family Bar Fisterra. Kein AAA, keine kopierten Assets.",
+	"Modules": [
+		{ "Name": "WorldFamilyFighters", "Type": "Runtime", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "Interchange", "Enabled": true },
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true }
+	]
+}
